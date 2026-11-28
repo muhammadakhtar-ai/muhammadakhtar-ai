@@ -186,16 +186,6 @@ My focus is on becoming an engineer who can build AI systems that are not only i
 
 ---
 
-# 🤝 Open to Opportunities
-
-I'm currently open to opportunities in:
-
-**AI Internships · Generative AI Internships · Junior AI Developer Roles · Applied AI Projects · Freelance AI Development · Remote Opportunities**
-
-If you're working on an interesting AI project, product, or engineering problem, I'd be happy to connect.
-
----
-
 # 📫 Let's Connect
 
 - 💼 **LinkedIn:** [Muhammad Akhtar](https://linkedin.com/in/ai-engineer-muhammad-akhtar)
