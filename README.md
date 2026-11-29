@@ -1,4 +1,4 @@
-# Hi, I'm Muhammad Akhtar 👋
+Assalam o Alaikum I'm Muhammad Akhtar
 
 ### Aspiring AI Engineer | Generative AI | Agentic AI | Applied AI
 
@@ -22,12 +22,12 @@ I believe the best way to learn AI engineering is to combine strong fundamentals
 | 02 | Data & Machine Learning Fundamentals | ✅ Completed |
 | 03 | Deep Learning, NLP & Transformers | 🔄 In Progress |
 | 04 | Generative AI & LLM Fundamentals | ✅ Completed|
-| 05 | Embeddings, Vector Databases & RAG | ⏳ Upcoming |
-| 06 | LLM Application Engineering | ⏳ Upcoming |
+| 05 | Embeddings, Vector Databases & RAG |  🔄 In Progress |
+| 06 | LLM Application Engineering |  🔄 In Progress|
 | 07 | Tool Calling & Agentic AI | ⏳ Upcoming |
 | 08 | LangGraph & Agent Workflows | ⏳ Upcoming |
 | 09 | Multi-Agent Systems & MCP | ⏳ Upcoming |
-| 10 | AI Backend & Production Engineering | ⏳ Upcoming |
+| 10 | AI Backend & Production Engineering | 🔄 In Progress |
 | 11 | Docker, Cloud & Deployment |  ✅ Completed |
 | 12 | AI Evaluation, Safety & Observability | ⏳ Upcoming |
 
